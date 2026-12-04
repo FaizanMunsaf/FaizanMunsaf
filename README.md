@@ -2,6 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:6C63FF,100:1a1a2e&height=180&section=header&text=Faizan%20Munsaf&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Senior%20AI%2FML%20Engineer%20%C2%B7%20LLM%20Agents%20%C2%B7%20RAG%20%C2%B7%20Voice%20AI%20%C2%B7%20Computer%20Vision&descAlignY=56&descSize=15&descColor=ffffff"/>
 
+<a href="https://github.com/FaizanMunsaf"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=600&height=40&lines=Senior+AI%2FML+Engineer;LLM+Agents+%26+RAG+Systems;Real-time+Voice+AI;Computer+Vision+%26+Face+Recognition;FastAPI+%C2%B7+AWS+%C2%B7+Azure" alt="Typing SVG" /></a>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-munsaf-generative-ai/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faizanmunsaf-github-io.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanmunsaf@gmail.com)
