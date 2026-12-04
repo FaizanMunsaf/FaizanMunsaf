@@ -68,7 +68,7 @@ Things I've spent the most time on:
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%236C63FF&height=24" height="24" align="top"/> Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,postgres&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark"/>
 
 **AI / LLM**<br/>
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -92,6 +92,7 @@ Things I've spent the most time on:
 
 **Backend & data**<br/>
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
