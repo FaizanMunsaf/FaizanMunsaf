@@ -57,7 +57,7 @@ Things I've spent the most time on:
 
 | Model | Type | Description |
 |:--|:--:|:--|
-| [t5-squad-v1](https://huggingface.co/FaizanMunsaf/t5-squad-v1) | QA | T5 fine-tuned on SQuAD for question generation and answering |
+| [t5-squad-v1](https://huggingface.co/FaizanMunsaf/t5-squad-v1) | QA | T5 fine-tuned on SQuAD for question generation and answering. It powers AutoQuiz, my project that turns uploaded books into MCQs for teachers |
 | [llama2-qlora-finetunined-Quote](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetunined-Quote) | LLM | LLaMA 2 fine-tuned with QLoRA to generate quotes |
 | [llama2-qlora-finetunined-french](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetunined-french) | LLM | LLaMA 2 fine-tuned with QLoRA for French |
 
