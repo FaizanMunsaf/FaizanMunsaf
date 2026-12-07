@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanmunsaf@gmail.com)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/FaizanMunsaf)
 
-<img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2322C55E&height=14" height="14"/> Building production LLM systems. Say hi: official.faizanmunsaf@gmail.com
+<img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2322C55E&height=14" height="14"/> Building production LLM systems. Say hi: faizanmunsaf@gmail.com
 
 </div>
 
@@ -60,8 +60,8 @@ Things I've spent the most time on:
 | Model | Type | Description |
 |:--|:--:|:--|
 | [t5-squad-v1](https://huggingface.co/FaizanMunsaf/t5-squad-v1) | QA | T5 fine-tuned on SQuAD for question generation and answering. It powers AutoQuiz, my project that turns uploaded books into MCQs for teachers |
-| [llama2-qlora-finetunined-Quote](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetunined-Quote) | LLM | LLaMA 2 fine-tuned with QLoRA to generate quotes |
-| [llama2-qlora-finetunined-french](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetunined-french) | LLM | LLaMA 2 fine-tuned with QLoRA for French |
+| [llama2-qlora-finetuned-Quote](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetuned-Quote) | LLM | LLaMA 2 fine-tuned with QLoRA to generate quotes |
+| [llama2-qlora-finetuned-french](https://huggingface.co/FaizanMunsaf/llama2-qlora-finetuned-french) | LLM | LLaMA 2 fine-tuned with QLoRA for French |
 
 ---
 
@@ -144,7 +144,7 @@ Generative AI (Coursera) · Deep Learning (NVIDIA) · Prompt Engineering · Mach
 
 The easiest way to reach me is LinkedIn or email. I'm looking for full-time roles and also take freelance work on agents, RAG and voice.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-faizan--munsaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-munsaf-generative-ai/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-faizan--munsaf--generative--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-munsaf-generative-ai/)
 [![Email](https://img.shields.io/badge/faizanmunsaf@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanmunsaf@gmail.com)
 [![Kaggle](https://img.shields.io/badge/Kaggle-faizanmunsaf-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/faizanmunsaf)
 [![X](https://img.shields.io/badge/X-@FaizanMunsaf-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FaizanMunsaf)
