@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanmunsaf@gmail.com)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/FaizanMunsaf)
 
-<img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2322C55E&height=14" height="14"/> Open to senior AI/ML engineering roles, remote or relocation.
+<img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2322C55E&height=14" height="14"/> Building production LLM systems. Say hi: official.faizanmunsaf@gmail.com
 
 </div>
 
